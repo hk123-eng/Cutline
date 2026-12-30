@@ -1,0 +1,11 @@
+{
+  "name": "cutline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local video editor that runs in your browser. Node.js and FFmpeg, no other dependencies.",
+  "scripts": {
+    "start": "node server.js --open",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}

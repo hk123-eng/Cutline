@@ -1,0 +1,10 @@
+# Your own media, projects, fonts and exports stay on your computer
+/data/
+/Exports/
+
+# Speech models are large; the README says where to get them
+/models/*.bin
+
+# Contains this computer's paths; make-shortcuts.ps1 creates it
+*.lnk
+node_modules/

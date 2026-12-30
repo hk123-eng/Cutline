@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cutline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <div class="tb-left"></div>
+      <div class="tb-right"></div>
+    </header>
+    <main id="workspace">
+      <aside id="left-panel">
+        <nav id="left-tabs"></nav>
+        <section id="left-content"></section>
+      </aside>
+      <section id="preview-area">
+        <div id="preview-stage">
+          <div id="preview-wrap"><canvas id="preview"></canvas></div>
+        </div>
+        <div id="player-bar"></div>
+      </section>
+      <aside id="inspector"></aside>
+    </main>
+    <div id="h-split" title="Drag to resize the timeline"></div>
+    <section id="timeline-area">
+      <div id="tl-toolbar"></div>
+      <div id="tl-scroll"><div id="tl-content"></div></div>
+    </section>
+  </div>
+  <div id="home" class="overlay"></div>
+  <div id="modal-root"></div>
+  <div id="toasts"></div>
+  <div id="media-pool" aria-hidden="true"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
